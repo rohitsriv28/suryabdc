@@ -300,14 +300,21 @@ export interface TeamMemberItem {
   expertise: string[];
 }
 
-export interface GalleryPhoto {
+export interface GallerySlide {
+  imageUrl: string;
+  title: string;
+  description: string;
+}
+
+export interface GalleryAlbum {
   id: string;
   title: string;
-  category: "Training" | "Field Work" | "Partnership" | "Events";
+  category: "Training" | "Field Work" | "Events";
   date: string;
   location: string;
-  imageUrl: string;
+  coverImage: string;
   caption: string;
+  photos: GallerySlide[];
 }
 
 export const IMPACT_STATS: StatItem[] = [
@@ -529,87 +536,87 @@ export const OUR_COMMITMENT =
 
 export const FEATURED_PROJECTS: ProjectItem[] = [
   {
-    id: "helvetas-nepal-enterprise-dev",
-    title: "Business & Enterprise Development Initiative",
+    id: "chitwan-investment-readiness-tot",
+    title: "Investment Readiness Training of Trainers (ToT)",
     description:
-      "SBDC is currently working with Helvetas Nepal on business and enterprise development-related activities.",
+      "SBDC participated in a 3-day Investment Readiness ToT under the ACUMEN – Helvetas Nepal initiative in Chitwan to strengthen enterprise advisory and investor readiness.",
     fullDescription:
-      "An ongoing, structured collaboration focusing on local enterprise development, capacity building for regional entrepreneurs, and practical business advisory tailored to Madhesh Province ground realities.",
-    location: "Madhesh Province, Nepal",
-    year: "2024 - Present",
-    category: "Enterprise Development",
-    beneficiariesCount: "Regional Enterprises",
-    partner: "Helvetas Nepal",
-    image:
-      "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80",
-    status: "Active",
-    outcomes: [
-      "Structured enterprise development activities delivered",
-      "Direct engagement with local entrepreneurs and business clusters",
-      "Accountable field execution and milestone reporting",
-    ],
-  },
-  {
-    id: "nada-madhesh-survey",
-    title: "NADA Madhesh Pradesh Survey & Field Research",
-    description:
-      "Completed survey-related work with practical exposure to field surveys, primary data collection, respondent interaction, and analytical reporting.",
-    fullDescription:
-      "A comprehensive field study covering enterprises and stakeholders across Madhesh Pradesh. The SBDC research team managed questionnaire administration, respondent mobilization, field interviews, and consolidated reporting.",
-    location: "Birgunj & Madhesh Districts",
-    year: "2024",
-    category: "Research & Surveys",
-    beneficiariesCount: "Survey Respondents & Enterprises",
-    partner: "NADA Madhesh Pradesh",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
-    status: "Completed",
-    outcomes: [
-      "Full coverage of designated field respondent targets",
-      "Rigorous primary data collection and ground verification",
-      "Comprehensive analytical report and findings delivered to NADA",
-    ],
-  },
-  {
-    id: "women-entrepreneurship-dev",
-    title: "Women Entrepreneurship Development & Mentoring",
-    description:
-      "Empowering women entrepreneurs with skills, startup orientation, financial literacy, and market linkages across Madhesh Province.",
-    fullDescription:
-      "A comprehensive initiative aimed at accelerating women-owned micro and small enterprises. Participants received dedicated mentoring in digital accounting, brand storytelling, and institutional readiness.",
-    location: "Birgunj, Madhesh Province",
-    year: "2024",
+      "From 1 to 3 November 2026, SBDC's founder Atul Kumar participated as an Enterprise Service Provider (ESP) in the Investment Readiness Training of Trainers (ToT) held at CMT Resort, Bharatpur, Chitwan, under the ACUMEN – Helvetas Nepal initiative. Alongside enterprise-development participants from Birgunj, Nijgadh, Lalbandi, and Hariwan, the programme focused on assessing enterprise investment readiness, identifying improvement areas, and structuring bankable business and investment proposals. SBDC will apply these frameworks in its advisory work with entrepreneurs across Madhesh Province.",
+    location: "Bharatpur, Chitwan",
+    year: "Nov 2026",
     category: "Entrepreneurship & Training",
-    beneficiariesCount: "120+ Female Founders",
-    partner: "Enterprise Alliance",
+    beneficiariesCount: "Enterprise Service Providers",
+    partner: "ACUMEN – Helvetas Nepal",
     image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+      "/images/activities/2026-11_chitwan-tot_hall-group-photo-cmt-resort.jpg",
     status: "Completed",
     outcomes: [
-      "Practical business plan drafting for participating founders",
-      "Hands-on Training of Trainers (ToT) modules completed",
-      "Structured peer-networking circles established",
+      "Strengthened structured investment-readiness assessment capabilities",
+      "Enhanced proposal framing for banks and impact investors",
+      "Coordinated ESP group participation from Madhesh Province",
     ],
   },
   {
-    id: "sme-feasibility-business-planning",
-    title: "SME Feasibility & Business Planning Support",
+    id: "jaipur-biopaint-training-knhpi",
+    title: "Khadi Prakritik (Bio) Paint Training at KNHPI",
     description:
-      "Assisting small and medium enterprises with feasibility studies, detailed project reports (DPR), and commercial planning.",
+      "SBDC's founder completed a week-long hands-on technical training on producing eco-friendly cow-dung bio-paint at KNHPI, Jaipur, supported by Helvetas Nepal.",
     fullDescription:
-      "Working closely with agro-enterprises and local businesses to assess operational viability, prepare bank-ready documentation, and optimize business models.",
-    location: "Parsa & Bara Districts",
-    year: "2024",
-    category: "Business Planning",
-    beneficiariesCount: "45+ Local SMEs",
-    partner: "Madhesh Industry Chamber",
+      "From 11 to 16 October 2026, SBDC's founder Atul Kumar attended a hands-on training on Khadi Prakritik (bio) paint made from cow dung at the Kumarappa National Handmade Paper Institute (KNHPI) in Jaipur, Rajasthan, India, with support from Helvetas Nepal's InElam Project. As one of two participants from Nepal, he completed theoretical and pilot-plant sessions covering raw material cleaning, eco-friendly bleaching, distemper and emulsion production, and technology transfer pathways, identifying new green-enterprise opportunities for local dairy and cow-shelter ecosystems.",
+    location: "KNHPI, Jaipur, India",
+    year: "Oct 2026",
+    category: "Entrepreneurship & Training",
+    beneficiariesCount: "Green Enterprise Study",
+    partner: "Helvetas Nepal (InElam) / KNHPI",
     image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+      "/images/activities/2026-10_jaipur-biopaint_certificate-award-knhpi.jpg",
     status: "Completed",
     outcomes: [
-      "Feasibility assessments completed across commercial clusters",
-      "Bank-aligned project documentation prepared for participants",
-      "Operational workflow enhancements implemented",
+      "Hands-on pilot plant exposure from raw material prep to finished paint",
+      "Established technical liaison with KNHPI for future advisory support",
+      "Mapped local feasibility and trial roadmap for Madhesh Province",
+    ],
+  },
+  {
+    id: "kathmandu-biopaint-national-dialogue",
+    title: "National Dialogue: The Bio Paint Story & Way Forward",
+    description:
+      "SBDC attended Helvetas Nepal's InElam Project national dialogue in Kathmandu and coordinated the Birgunj delegation on lead-free green enterprise models.",
+    fullDescription:
+      "On 18 September 2026, SBDC's founder Atul Kumar participated in Helvetas Nepal's InElam Project National Dissemination and Dialogue 'The Sharing of the Bio Paint's Story' at Square Hotel, Pulchowk, Kathmandu, and coordinated travel and logistics for a delegation from Birgunj. The dialogue brought together researchers, health professionals, financial institutions, entrepreneurs, and government representatives to examine lead-free bio-paint viability, environmental health, and policy support—strengthening institutional linkages for SBDC's SYOB/GED facilitation work in Birgunj.",
+    location: "Pulchowk, Kathmandu",
+    year: "Sept 2026",
+    category: "Events & Networking",
+    beneficiariesCount: "Birgunj Delegation",
+    partner: "Helvetas Nepal (InElam Project)",
+    image:
+      "/images/activities/2026-09_kathmandu-biopaint_birgunj-delegation-stage.jpg",
+    status: "Completed",
+    outcomes: [
+      "Coordinated multi-stakeholder delegation participation from Birgunj",
+      "Engaged with national researchers, BFIs, and policy stakeholders",
+      "Applied green enterprise insights to local SYOB/GED facilitation",
+    ],
+  },
+  {
+    id: "diktel-khotang-area-potential-survey",
+    title: "Area Potential Survey (APS) in Diktel, Khotang",
+    description:
+      "SBDC's founder joined a four-member survey team in Diktel Rupakot Majhuwagadhi Municipality to assess local green enterprise and circular economy potential.",
+    fullDescription:
+      "In September 2026, SBDC's founder Atul Kumar joined a four-member survey team conducting an Area Potential Survey (APS) in Diktel Rupakot Majhuwagadhi Municipality, Khotang, Koshi Province. Carried out as a joint initiative of the Environment and Biodiversity Division (Ministry of Forests and Environment), InElam / Helvetas Nepal, the municipality, and Kushal Business Consultancy and Training Centre Pvt. Ltd., the field assessment combined municipal record reviews, key informant interviews, focus group discussions, and field observations using the InElam Circular Economy Assessment Framework.",
+    location: "Diktel, Khotang (Koshi Province)",
+    year: "Sept 2026",
+    category: "Research & Surveys",
+    beneficiariesCount: "Municipal Stakeholders",
+    partner: "InElam / Helvetas & Kushal Consultancy",
+    image:
+      "/images/activities/2026-09_diktel-khotang-aps_khotang-udhyami-kosheli-ghar-team.jpg",
+    status: "Completed",
+    outcomes: [
+      "Contributed technical and business assessment across field sites",
+      "Conducted stakeholder interviews and community focus group discussions",
+      "Evaluated circular economy opportunities using the InElam framework",
     ],
   },
 ];
@@ -730,8 +737,7 @@ export const PROGRAM_TYPES = [
     title: "Government Schemes",
     description:
       "Access to national and local government programs, subsidized enterprise credit facilities, and fiscal incentives.",
-    image:
-      "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=600&q=80",
+    image: "/images/nepal-government-emblem.svg",
   },
   {
     title: "Funding Opportunities",
@@ -770,125 +776,254 @@ export const PROGRAM_TYPES = [
   },
 ];
 
-export const GALLERY_PHOTOS: GalleryPhoto[] = [
+export const GALLERY_ALBUMS: GalleryAlbum[] = [
   {
-    id: "g1",
-    title: "Women Enterprise Bootcamp - Kathmandu",
+    id: "album-chitwan-tot",
+    title: "Investment Readiness Training of Trainers (ToT)",
     category: "Training",
-    date: "August 2024",
-    location: "Kathmandu",
-    imageUrl:
-      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+    date: "November 2026",
+    location: "CMT Resort, Bharatpur, Chitwan",
+    coverImage:
+      "/images/activities/2026-11_chitwan-tot_hall-group-photo-cmt-resort.jpg",
     caption:
-      "Participants engaging in financial modeling and digital marketing exercises during the 3-day cohort session.",
+      "SBDC's founder joined a 3-day Investment Readiness Training of Trainers under the ACUMEN – Helvetas Nepal initiative in Bharatpur, Chitwan.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-11_chitwan-tot_hall-group-photo-cmt-resort.jpg",
+        title: "Training Hall Group Photo — CMT Resort",
+        description:
+          "Participants and facilitators gathered on stage inside the CMT Resort training hall during the 3-day Investment Readiness ToT.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-11_chitwan-tot_outdoor-group-photo-cmt-hotel.jpg",
+        title: "Outdoor Cohort Portrait — CMT Hotel",
+        description:
+          "Enterprise Service Providers and trainers from Madhesh Province and partner regions outside CMT Resort, Bharatpur.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-11_chitwan-tot_participant-presentation-stage.jpg",
+        title: "ESP Group Presentation Session",
+        description:
+          "SBDC's founder Atul Kumar presenting enterprise investment-readiness assessment insights during an interactive group exercise.",
+      },
+    ],
   },
   {
-    id: "g2",
-    title: "Stakeholder Alignment & Partner Consultation",
-    category: "Partnership",
-    date: "July 2024",
-    location: "SBDC Head Office",
-    imageUrl:
-      "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=800&q=80",
+    id: "album-jaipur-biopaint",
+    title: "Khadi Prakritik (Bio) Paint Training at KNHPI",
+    category: "Training",
+    date: "October 2026",
+    location: "KNHPI, Jaipur, India",
+    coverImage:
+      "/images/activities/2026-10_jaipur-biopaint_certificate-award-knhpi.jpg",
     caption:
-      "Roundtable dialogue with regional development partners and cooperative leaders.",
+      "SBDC's founder completed a week-long hands-on training on making bio-paint from cow dung at KNHPI, Jaipur, India.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-10_jaipur-biopaint_certificate-award-knhpi.jpg",
+        title: "Training Completion Certificate Award",
+        description:
+          "SBDC's founder Atul Kumar receiving his completion certificate at the Kumarappa National Handmade Paper Institute (KNHPI), Jaipur.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-10_jaipur-biopaint_knhpi-main-building-team.jpg",
+        title: "KNHPI Campus Group Portrait",
+        description:
+          "Participants and institute experts standing at the main entrance of KNHPI (KVIC, Ministry of MSME) in Sanganer, Jaipur.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-10_jaipur-biopaint_pilot-plant-processing.jpg",
+        title: "Pilot Plant Dispersion Practice",
+        description:
+          "Hands-on pilot plant session demonstrating eco-friendly bio-paint dispersion and processing workflows.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-10_jaipur-biopaint_raw-material-mixing.jpg",
+        title: "Raw Material Preparation & Mixing",
+        description:
+          "Practical demonstration of preparing washed and bleached natural base materials for distemper and emulsion bio-paint.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-10_jaipur-biopaint_classroom-theory-session.jpg",
+        title: "Technical Classroom & Q&A Session",
+        description:
+          "Theory session with KNHPI specialists covering paint quality standards, technology transfer documentation, and enterprise schemes.",
+      },
+    ],
   },
   {
-    id: "g3",
-    title: "SME Technical Field Assessment",
+    id: "album-diktel-aps",
+    title: "Area Potential Survey (APS) — Diktel, Khotang",
     category: "Field Work",
-    date: "June 2024",
-    location: "Pokhara, Gandaki",
-    imageUrl:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+    date: "September 2026",
+    location: "Diktel Rupakot Majhuwagadhi Municipality, Khotang",
+    coverImage:
+      "/images/activities/2026-09_diktel-khotang-aps_khotang-udhyami-kosheli-ghar-team.jpg",
     caption:
-      "On-site quality and machinery audit at an agro-processing facility.",
+      "SBDC's founder was part of the survey team for an Area Potential Survey in Diktel Municipality, Khotang, mapping local resources and green enterprise opportunities.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-09_diktel-khotang-aps_khotang-udhyami-kosheli-ghar-team.jpg",
+        title: "Khotang Udhyami Kosheli Ghar Field Visit",
+        description:
+          "The four-member Area Potential Survey team outside Khotang Udhyami Kosheli Ghar assessing local handicraft and enterprise linkages.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-11_chitwan-tot_diktel-mayor-delegation-meeting.jpg",
+        title: "Municipal Leadership Briefing — Mayor's Office",
+        description:
+          "Survey team meeting with Diktel Rupakot Majhuwagadhi Municipality leadership to discuss local green enterprise priorities.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_diktel-khotang-aps_cottage-small-industries-office-diktel.jpg",
+        title: "Cottage & Small Industries Office Consultation",
+        description:
+          "Field coordination at the Cottage & Small Industries Office in Diktel for desk review and local enterprise data.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_diktel-khotang-aps_homestay-community-meeting-focus.jpg",
+        title: "Community Focus Group Discussion",
+        description:
+          "Interactive focus group discussion with rural entrepreneurs and community members on local resource-based enterprises.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_diktel-khotang-aps_bamboo-furniture-products.jpg",
+        title: "Local Bamboo Craft Value Chain Assessment",
+        description:
+          "Inspecting locally crafted bamboo furniture products evaluated as a high-potential green enterprise sector.",
+      },
+    ],
   },
   {
-    id: "g4",
-    title: "Youth Startup Pitch Day",
+    id: "album-kathmandu-biopaint",
+    title: "National Dialogue: The Bio Paint Story & Way Forward",
     category: "Events",
-    date: "May 2024",
-    location: "Biratnagar",
-    imageUrl:
-      "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80",
+    date: "18 September 2026",
+    location: "Square Hotel, Pulchowk, Kathmandu",
+    coverImage:
+      "/images/activities/2026-09_kathmandu-biopaint_birgunj-delegation-stage.jpg",
     caption:
-      "Young innovators presenting sustainable business plans to an advisory evaluation panel.",
-  },
-  {
-    id: "g5",
-    title: "Agro-Enterprise Buyer-Seller Meet",
-    category: "Events",
-    date: "April 2024",
-    location: "Butwal, Lumbini",
-    imageUrl:
-      "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80",
-    caption:
-      "Facilitating supply agreements between agricultural cooperatives and urban distributors.",
-  },
-  {
-    id: "g6",
-    title: "Regional Financial Literacy Workshop",
-    category: "Training",
-    date: "March 2024",
-    location: "Chitwan",
-    imageUrl:
-      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
-    caption:
-      "Hands-on instruction on banking documentation, tax filing, and cash flow tracking.",
+      "SBDC's founder joined Helvetas Nepal's national dialogue on 'The Bio Paint Story and the Way Forward' in Kathmandu with a delegation from Birgunj.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-09_kathmandu-biopaint_birgunj-delegation-stage.jpg",
+        title: "Birgunj Delegation on Stage",
+        description:
+          "SBDC's founder Atul Kumar and members of the Birgunj delegation on stage at Square Hotel, Pulchowk, Kathmandu.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_kathmandu-biopaint_panelists-discussion-wide.jpg",
+        title: "Multi-Sector Stakeholder Panel",
+        description:
+          "Wide view of the dialogue panel connecting science, early childhood health, banking, and green enterprise perspectives.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_kathmandu-biopaint_hall-wide-presentation.jpg",
+        title: "National Dissemination Hall Session",
+        description:
+          "Participants attending presentations on bio-paint production technology, lead-free testing, and government support.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_kathmandu-biopaint_audience-presentation.jpg",
+        title: "Delegate & Audience Engagement",
+        description:
+          "Researchers, financial institutions, and entrepreneurs participating in the full-day InElam Project dissemination programme.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-09_kathmandu-biopaint_stage-token-presentation.jpg",
+        title: "Token of Appreciation Ceremony",
+        description:
+          "Organizers presenting tokens of appreciation to speakers and participating delegations at the close of the dialogue.",
+      },
+    ],
   },
 ];
 
 export const ACTIVITIES: ActivityItem[] = [
   {
-    id: "act-1",
-    title: "Masterclass on Access to Subsidized Enterprise Financing",
-    date: "September 15, 2024",
-    location: "Hotel Annapurna, Kathmandu",
-    type: "Workshop",
-    participants: 45,
-    description:
-      "An intensive briefing on government subsidized loan interest subsidies, required bank paperwork, and project feasibility criteria.",
-    image:
-      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
-    keyOutcomes: [
-      "Understanding credit rating and collateral alternatives",
-      "Direct Q&A with commercial bank SME officers",
-      "Interactive checklist distributed to all attendees",
-    ],
-  },
-  {
-    id: "act-2",
-    title: "Digital Accounting & Tax Compliance Clinic",
-    date: "August 20, 2024",
-    location: "SBDC Training Hall, Birgunj, Parsa",
+    id: "act-chitwan-tot",
+    title: "Investment Readiness Training of Trainers (ToT)",
+    date: "1 – 3 November 2026",
+    location: "CMT Resort, Bharatpur, Chitwan",
     type: "Training",
-    participants: 30,
+    participants: 8,
     description:
-      "Practical digital bookkeeping training using accessible accounting software to help small business owners streamline VAT and PAN compliance.",
+      "Participated as an Enterprise Service Provider (ESP) under the ACUMEN – Helvetas Nepal initiative to strengthen investment readiness evaluation and business proposal structuring.",
     image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+      "/images/activities/2026-11_chitwan-tot_hall-group-photo-cmt-resort.jpg",
     keyOutcomes: [
-      "All 30 businesses setup standard chart of accounts",
-      "Reduction in bookkeeping errors by over 50%",
-      "Templates provided for monthly financial close",
+      "Assessed enterprise investment readiness criteria",
+      "Structured bankable and investor-ready proposal frameworks",
+      "Coordinated participation for Madhesh Province ESP representatives",
     ],
   },
   {
-    id: "act-3",
-    title: "Women in Agri-Business Networking Forum",
-    date: "July 12, 2024",
-    location: "Pokhara Event Centre",
-    type: "Networking",
-    participants: 60,
+    id: "act-jaipur-biopaint",
+    title: "Khadi Prakritik (Bio) Paint Training at KNHPI",
+    date: "11 – 16 October 2026",
+    location: "KNHPI, Jaipur, Rajasthan, India",
+    type: "Training",
+    participants: 2,
     description:
-      "Connecting female agricultural producers and food processors with institutional buyers, cold storage providers, and packaging suppliers.",
+      "Completed a week-long practical and laboratory training on producing eco-friendly cow-dung bio-paint at KNHPI, supported by Helvetas Nepal's InElam Project.",
     image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+      "/images/activities/2026-10_jaipur-biopaint_certificate-award-knhpi.jpg",
     keyOutcomes: [
-      "8 collaborative supply linkages formed",
-      "Joint logistics pooling agreement piloted",
-      "Creation of an ongoing peer WhatsApp advisory network",
+      "End-to-end pilot plant exposure from raw material prep to emulsion paint",
+      "Established technical linkage with KNHPI experts",
+      "Identified local green enterprise pathways for Madhesh Province",
+    ],
+  },
+  {
+    id: "act-kathmandu-biopaint",
+    title: "National Dialogue: The Sharing of the Bio Paint's Story",
+    date: "18 September 2026",
+    location: "Square Hotel, Pulchowk, Kathmandu",
+    type: "Seminar",
+    participants: 9,
+    description:
+      "Attended Helvetas Nepal's InElam Project national dissemination dialogue and coordinated travel and logistics for the delegation from Birgunj.",
+    image:
+      "/images/activities/2026-09_kathmandu-biopaint_birgunj-delegation-stage.jpg",
+    keyOutcomes: [
+      "Facilitated Birgunj delegation participation across sectors",
+      "Gathered commercial and health evidence on lead-free bio-paint",
+      "Strengthened networks with financial institutions and researchers",
+    ],
+  },
+  {
+    id: "act-diktel-aps",
+    title: "Area Potential Survey (APS) — Diktel Municipality",
+    date: "September 2026",
+    location: "Diktel Rupakot Majhuwagadhi Municipality, Khotang",
+    type: "Field Visit",
+    participants: 4,
+    description:
+      "Contributed technical and business assessment as part of a four-member survey team mapping local green enterprise and circular economy opportunities.",
+    image:
+      "/images/activities/2026-09_diktel-khotang-aps_khotang-udhyami-kosheli-ghar-team.jpg",
+    keyOutcomes: [
+      "Conducted key informant interviews and focus group discussions",
+      "Assessed local bamboo, agricultural, and circular economy value chains",
+      "Applied the InElam Circular Economy Assessment Framework",
     ],
   },
 ];

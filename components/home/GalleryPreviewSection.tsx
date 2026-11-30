@@ -2,12 +2,12 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Eye, X } from "lucide-react";
-import { GALLERY_PHOTOS } from "@/lib/data";
+import { ArrowRight, Eye } from "lucide-react";
+import { GALLERY_ALBUMS, GalleryAlbum } from "@/lib/data";
+import GalleryCarouselModal from "@/components/ui/GalleryCarouselModal";
 
 export default function GalleryPreviewSection() {
-  const [activePhoto, setActivePhoto] = useState<string | null>(null);
-  const previewPhotos = GALLERY_PHOTOS.slice(0, 5);
+  const [activeAlbum, setActiveAlbum] = useState<GalleryAlbum | null>(null);
 
   return (
     <section className="py-20 bg-brand-light-gray/40 border-t border-brand-border/60">
@@ -31,31 +31,31 @@ export default function GalleryPreviewSection() {
           </Link>
         </div>
 
-        {/* 5-photo responsive flex/grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
-          {previewPhotos.map((photo) => (
+        {/* 4-activity responsive grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {GALLERY_ALBUMS.map((album) => (
             <div
-              key={photo.id}
-              onClick={() => setActivePhoto(photo.imageUrl)}
-              className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm hover:shadow-md cursor-pointer group bg-brand-border"
+              key={album.id}
+              onClick={() => setActiveAlbum(album)}
+              className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-sm hover:shadow-lg cursor-pointer group bg-brand-border"
             >
               <img
-                src={photo.imageUrl}
-                alt={photo.title}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                src={album.coverImage}
+                alt={album.title}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 loading="lazy"
                 decoding="async"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-brand-maroon/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-3 flex flex-col justify-end">
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-maroon/90 via-brand-maroon/35 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 flex flex-col justify-end">
                 <span className="text-[10px] font-bold text-brand-orange-300 uppercase">
-                  {photo.category}
+                  {album.category} • {album.date}
                 </span>
-                <p className="text-[12px] font-semibold text-white line-clamp-1">
-                  {photo.title}
+                <p className="text-xs sm:text-sm font-bold text-white line-clamp-2 mt-0.5">
+                  {album.title}
                 </p>
-                <div className="flex items-center gap-1 text-[10px] text-neutral-300 mt-1">
-                  <Eye className="w-3 h-3 text-brand-orange" />
-                  <span>Click to view</span>
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-brand-orange w-fit px-3 py-1 rounded-full mt-2 shadow">
+                  <Eye className="w-3.5 h-3.5" />
+                  <span>View Photos</span>
                 </div>
               </div>
             </div>
@@ -63,31 +63,11 @@ export default function GalleryPreviewSection() {
         </div>
       </div>
 
-      {/* Lightbox Modal */}
-      {activePhoto && (
-        <div
-          className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4"
-          onClick={() => setActivePhoto(null)}
-        >
-          <button
-            onClick={() => setActivePhoto(null)}
-            className="absolute top-6 right-6 text-white hover:text-brand-orange p-2 z-50"
-            aria-label="Close image"
-          >
-            <X className="w-8 h-8" />
-          </button>
-          <div
-            className="max-w-4xl max-h-[85vh] rounded-xl overflow-hidden shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <img
-              src={activePhoto}
-              alt="Expanded view"
-              className="max-w-full max-h-[85vh] object-contain"
-            />
-          </div>
-        </div>
-      )}
+      {/* Carousel Modal */}
+      <GalleryCarouselModal
+        album={activeAlbum}
+        onClose={() => setActiveAlbum(null)}
+      />
     </section>
   );
 }

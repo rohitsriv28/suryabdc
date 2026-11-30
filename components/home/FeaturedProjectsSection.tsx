@@ -17,13 +17,13 @@ export default function FeaturedProjectsSection() {
               Some of Our Recent Initiatives
             </h2>
           </div>
-          <Link
+          {/* <Link
             href="/projects"
             className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-orange hover:text-brand-orange-deep group transition-colors flex-shrink-0"
           >
             <span>View All Projects</span>
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </Link>
+          </Link> */}
         </div>
 
         {/* Projects Grid */}

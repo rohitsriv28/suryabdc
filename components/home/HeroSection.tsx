@@ -43,7 +43,7 @@ export default function HeroSection() {
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
-                href="/projects"
+                href="/gallery"
                 className="bg-white hover:bg-brand-light-gray text-brand-maroon border border-brand-border font-bold text-sm sm:text-[15px] px-6 py-3.5 rounded-xl shadow-sm hover:shadow transition-all duration-200 text-center"
               >
                 Explore Our Work

@@ -181,11 +181,15 @@ export default function ServicesPage() {
                 key={prog.title}
                 className="bg-brand-warm-white rounded-2xl overflow-hidden border border-brand-border shadow-xs hover:shadow-md transition-all flex flex-col group"
               >
-                <div className="aspect-[16/9] overflow-hidden bg-brand-light-gray">
+                <div className="aspect-[16/9] overflow-hidden bg-white">
                   <img
                     src={prog.image}
                     alt={prog.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full group-hover:scale-105 transition-transform duration-500 ${
+                      prog.image.endsWith(".svg")
+                        ? "object-contain p-4"
+                        : "object-cover"
+                    }`}
                     loading="lazy"
                     decoding="async"
                   />

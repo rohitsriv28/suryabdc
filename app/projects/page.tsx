@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
   MapPin,
@@ -14,6 +15,7 @@ import { FEATURED_PROJECTS } from "@/lib/data";
 import CtaBannerSection from "@/components/home/CtaBannerSection";
 
 export default function ProjectsPage() {
+  notFound();
   const [selectedCategory, setSelectedCategory] = useState("All");
 
   const categories = [

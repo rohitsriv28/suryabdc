@@ -104,7 +104,7 @@ SBDC utilizes a structured, audit-ready 6-stage lifecycle to deliver consistent 
 | **`/projects`**           | Case studies & initiatives          | Filterable portfolio of community, enterprise, and institutional engagements.                                                                                                  |
 | **`/activities`**         | Events & workshops calendar         | Timeline of conducted and upcoming capacity-building programs, conferences, and stakeholder forums.                                                                            |
 | **`/impact`**             | Evidence-based outcomes             | Impact statistics, regional enterprise reach, and verified success stories.                                                                                                    |
-| **`/gallery`**            | Visual archive                      | Curated photo gallery of on-ground workshops, field visits, and formal ceremonies with lightbox modal.                                                                         |
+| **`/gallery`**            | Visual archive                      | 4 curated 2026 event albums with interactive photo carousel modal, image titles, and descriptions.                                                                             |
 | **`/contact`**            | Official inquiry portal             | Direct contact channels, Google Maps location, transactional Resend email dispatch (with anti-bot honeypot & sliding-window rate limiting), and official WhatsApp integration. |
 | **Legal Pages**           | Regulatory transparency             | Dedicated pages for [Disclaimer](/disclaimer), [Privacy Policy](/privacy-policy), and [Terms of Service](/terms-of-service).                                                   |
 
@@ -274,28 +274,30 @@ suryabdc-portal/
 │   ├── projects/               # Filterable projects, case studies & layout
 │   ├── activities/page.tsx     # Activity calendar & workshop records
 │   ├── impact/page.tsx         # Verified impact metrics & outcomes
-│   ├── gallery/                # High-res photo gallery with lightbox modal & layout
+│   ├── gallery/                # 4-event photo gallery with interactive carousel modal & layout
 │   ├── contact/                # Contact details, inquiry form, WhatsApp link & layout
+│   ├── not-found.tsx           # Custom branded 404 page
 │   ├── disclaimer/page.tsx     # Facilitation & regulatory disclaimer
 │   ├── privacy-policy/page.tsx # Corporate privacy policy
 │   ├── terms-of-service/       # Terms of service
 │   ├── api/contact/route.ts    # Secure Resend email route handler (rate limiting, honeypot, two-email dispatch)
 │   ├── robots.ts               # Dynamic robots.txt with sitemap reference
-│   └── sitemap.ts              # Dynamic sitemap.xml generator (12 verified canonical routes)
+│   └── sitemap.ts              # Dynamic sitemap.xml generator (canonical routes)
 ├── components/
 │   ├── layout/                 # Navbar, Footer, FloatingWhatsApp
-│   ├── ui/                     # Logo, Button, Modal, Lightbox, Badges
+│   ├── ui/                     # Logo, GalleryCarouselModal
 │   └── home/                   # Hero, WhatWeDo, HowItWorks, FeaturedProjects, StatsBar, etc.
 ├── lib/
 │   ├── constants.ts            # Brand meta, contact info (Birgunj), navigation links
-│   ├── data.ts                 # Centralized SITE_METADATA, PAGE_METADATA, Services, Team, Projects
+│   ├── data.ts                 # Centralized SITE_METADATA, PAGE_METADATA, Services, Team, Albums
 │   └── email-templates.ts      # Branded HTML/text templates for internal alert and visitor auto-confirmation
 ├── public/
-│   ├── favicon.png             # Official brand favicon
+│   ├── favicon.ico             # Official brand favicon
 │   ├── logos/
 │   │   ├── SuryaBDC-logo.png   # Primary square brand logo
+│   │   ├── SuryaBDC.png        # Primary header brand logo
 │   │   └── SuryaBDC-banner.png # High-resolution corporate header banner
-│   └── images/                 # Leadership headshots and verified gallery imagery
+│   └── images/                 # Leadership headshots, office photo, Nepal emblem, and curated activity albums
 ├── .env.example                # Documented template for Resend credentials & mail routing
 ├── CHANGELOG.md                # Version release history and updates ledger
 ├── README.md                   # Platform documentation

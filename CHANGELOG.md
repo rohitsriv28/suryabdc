@@ -4,6 +4,33 @@ All notable changes to the **Surya Business Development Center (SBDC) Web Portal
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-11-30
+
+### 🌟 Added & Updated
+
+- **Verified 2026 Event Albums & Interactive Gallery Carousel**:
+  - Replaced placeholder 2024 demo data in `lib/data.ts` (`FEATURED_PROJECTS`, `ACTIVITIES`, `GALLERY_ALBUMS`) with SBDC's 4 real 2026 engagements:
+    1. _Investment Readiness Training of Trainers (ToT)_ — CMT Resort, Bharatpur, Chitwan (Nov 2026)
+    2. _Khadi Prakritik (Bio) Paint Training_ — KNHPI, Jaipur, India (Oct 2026)
+    3. _Area Potential Survey (APS)_ — Diktel Rupakot Majhuwagadhi Municipality, Khotang (Sept 2026)
+    4. _National Dialogue: The Bio Paint Story & Way Forward_ — Square Hotel, Kathmandu (18 Sept 2026)
+  - Curated 18 descriptively named photographs in `public/images/activities/` (3–5 per event).
+  - Refactored `app/gallery/page.tsx` and `components/home/GalleryPreviewSection.tsx` into 4 venue-based event cards with a `"View Photos"` hover overlay.
+  - Built reusable `components/ui/GalleryCarouselModal.tsx` with arrow/keyboard navigation, thumbnail strip, and per-image title and short description.
+- **Custom Branded 404 Page (`app/not-found.tsx`)**:
+  - Created a brand-aligned 404 error view with direct navigation back to Home and Contact.
+- **Government Schemes Emblem (`app/services/page.tsx`, `lib/data.ts`)**:
+  - Replaced stock photo for _Government Schemes_ under _Domains & Opportunities_ with the official Nepal Government emblem (`public/images/nepal-government-emblem.svg`).
+
+### 🔄 Changed & Removed
+
+- **Temporary Route Hiding (`/projects`)**:
+  - Commented out `Projects` from `NAV_LINKS` (`lib/constants.ts`), excluded `/projects` from `app/sitemap.ts`, gated `app/projects/page.tsx` with `notFound()`, updated `HeroSection.tsx` (_"Explore Our Work"_ → `/gallery`), and hid the _"View All Projects"_ link in `FeaturedProjectsSection.tsx`.
+- **Asset Cleanup**:
+  - Removed unused `public/favicon.png` (728 KB) and 8 redundant activity image files from `public/images/activities/`.
+
+---
+
 ## [1.2.3] - 2026-09-24
 
 ### 🚀 Search Engine Automation & Real-Time Ingestion

@@ -2,20 +2,21 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Sparkles, MapPin, Calendar, Eye, X } from "lucide-react";
-import { GALLERY_PHOTOS, GalleryPhoto } from "@/lib/data";
+import { Sparkles, MapPin, Calendar, Eye } from "lucide-react";
+import { GALLERY_ALBUMS, GalleryAlbum } from "@/lib/data";
 import CtaBannerSection from "@/components/home/CtaBannerSection";
+import GalleryCarouselModal from "@/components/ui/GalleryCarouselModal";
 
 export default function GalleryPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
-  const [activePhoto, setActivePhoto] = useState<GalleryPhoto | null>(null);
+  const [activeAlbum, setActiveAlbum] = useState<GalleryAlbum | null>(null);
 
-  const categories = ["All", "Training", "Field Work", "Partnership", "Events"];
+  const categories = ["All", "Events", "Field Work", "Training"];
 
-  const filteredPhotos =
+  const filteredAlbums =
     selectedCategory === "All"
-      ? GALLERY_PHOTOS
-      : GALLERY_PHOTOS.filter((p) => p.category === selectedCategory);
+      ? GALLERY_ALBUMS
+      : GALLERY_ALBUMS.filter((album) => album.category === selectedCategory);
 
   return (
     <div className="bg-brand-warm-white min-h-screen">
@@ -39,8 +40,9 @@ export default function GalleryPage() {
           </h1>
           <div className="w-20 h-1 bg-brand-orange rounded-full mt-3 mb-5" />
           <p className="text-lg text-brand-text-secondary leading-relaxed">
-            Photographs from our workshops, stakeholder roundtables, field
-            quality audits, and community enterprise showcases.
+            Explore photographs from SBDC&apos;s recent participation in
+            national dialogues, field surveys, technical trainings, and
+            capacity-building programmes.
           </p>
         </div>
 
@@ -62,51 +64,51 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      {/* Photo Grid */}
+      {/* 4 Venue / Activity Cards Grid */}
       <section className="py-12 bg-white border-y border-brand-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filteredPhotos.map((photo) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {filteredAlbums.map((album) => (
               <div
-                key={photo.id}
-                onClick={() => setActivePhoto(photo)}
-                className="bg-brand-warm-white rounded-2xl overflow-hidden border border-brand-border shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer group flex flex-col"
+                key={album.id}
+                onClick={() => setActiveAlbum(album)}
+                className="bg-brand-warm-white rounded-3xl overflow-hidden border border-brand-border shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer group flex flex-col"
               >
                 <div className="relative aspect-[16/10] overflow-hidden bg-brand-light-gray">
                   <img
-                    src={photo.imageUrl}
-                    alt={photo.title}
+                    src={album.coverImage}
+                    alt={album.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                     decoding="async"
                   />
-                  <div className="absolute inset-0 bg-brand-maroon/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
-                    <span className="bg-brand-orange text-white text-xs font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg">
-                      <Eye className="w-3.5 h-3.5" />
-                      View Photo
+                  <div className="absolute inset-0 bg-brand-maroon/45 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                    <span className="bg-brand-orange text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-full flex items-center gap-2 shadow-lg">
+                      <Eye className="w-4 h-4" />
+                      View Photos
                     </span>
                   </div>
-                  <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-xs text-brand-maroon text-[11px] font-bold px-2.5 py-1 rounded-full">
-                    {photo.category}
+                  <span className="absolute top-3 left-3 bg-white/95 backdrop-blur-xs text-brand-maroon text-[11px] font-bold px-3 py-1 rounded-full shadow-xs">
+                    {album.category}
                   </span>
                 </div>
 
-                <div className="p-5 flex flex-col flex-grow">
-                  <h3 className="text-[16px] font-bold text-brand-maroon mb-1.5 group-hover:text-brand-orange transition-colors">
-                    {photo.title}
+                <div className="p-6 flex flex-col flex-grow">
+                  <h3 className="text-lg sm:text-xl font-bold text-brand-maroon mb-2 group-hover:text-brand-orange transition-colors">
+                    {album.title}
                   </h3>
-                  <p className="text-xs text-brand-text-secondary line-clamp-2 leading-relaxed mb-4 flex-grow">
-                    {photo.caption}
+                  <p className="text-xs sm:text-sm text-brand-text-secondary leading-relaxed mb-4 flex-grow">
+                    {album.caption}
                   </p>
 
-                  <div className="mt-auto pt-3 border-t border-brand-border/60 flex items-center justify-between text-[11.5px] text-brand-text-muted">
-                    <span className="flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-brand-orange" />
-                      {photo.location}
+                  <div className="mt-auto pt-3 border-t border-brand-border/60 flex flex-wrap items-center justify-between gap-2 text-xs text-brand-text-muted">
+                    <span className="flex items-center gap-1.5">
+                      <MapPin className="w-3.5 h-3.5 text-brand-orange flex-shrink-0" />
+                      {album.location}
                     </span>
-                    <span className="flex items-center gap-1">
-                      <Calendar className="w-3.5 h-3.5 text-brand-text-muted" />
-                      {photo.date}
+                    <span className="flex items-center gap-1.5">
+                      <Calendar className="w-3.5 h-3.5 text-brand-text-muted flex-shrink-0" />
+                      {album.date}
                     </span>
                   </div>
                 </div>
@@ -116,50 +118,11 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      {/* Lightbox Modal */}
-      {activePhoto && (
-        <div
-          className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center p-4 sm:p-6"
-          onClick={() => setActivePhoto(null)}
-        >
-          <button
-            onClick={() => setActivePhoto(null)}
-            className="absolute top-6 right-6 text-white hover:text-brand-orange p-2 z-50 bg-black/40 rounded-full"
-            aria-label="Close image"
-          >
-            <X className="w-7 h-7" />
-          </button>
-
-          <div
-            className="max-w-4xl max-h-[90vh] bg-neutral-900 rounded-2xl overflow-hidden shadow-2xl flex flex-col"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="relative max-h-[70vh] bg-black flex items-center justify-center overflow-hidden">
-              <img
-                src={activePhoto.imageUrl}
-                alt={activePhoto.title}
-                className="max-w-full max-h-[70vh] object-contain"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <div className="p-6 bg-neutral-900 text-white space-y-2">
-              <div className="flex items-center gap-3">
-                <span className="bg-brand-orange text-white text-xs font-bold px-2.5 py-0.5 rounded-full">
-                  {activePhoto.category}
-                </span>
-                <span className="text-xs text-neutral-400">
-                  {activePhoto.location} • {activePhoto.date}
-                </span>
-              </div>
-              <h3 className="text-lg font-bold">{activePhoto.title}</h3>
-              <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed">
-                {activePhoto.caption}
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
+      {/* Carousel Modal */}
+      <GalleryCarouselModal
+        album={activeAlbum}
+        onClose={() => setActiveAlbum(null)}
+      />
 
       {/* Bottom CTA */}
       <div className="py-20">

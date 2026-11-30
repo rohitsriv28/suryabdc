@@ -31,7 +31,7 @@ export const NAV_LINKS = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
   { name: "What We Do", href: "/services" },
-  { name: "Projects", href: "/projects" },
+  // { name: "Projects", href: "/projects" },
   // { name: "Activities", href: "/activities" },
   { name: "Impact", href: "/impact" },
   { name: "Gallery", href: "/gallery" },
