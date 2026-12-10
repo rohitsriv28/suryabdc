@@ -33,7 +33,7 @@ export default function GalleryPreviewSection() {
 
         {/* 4-activity responsive grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {GALLERY_ALBUMS.map((album) => (
+          {GALLERY_ALBUMS.slice(0, 4).map((album) => (
             <div
               key={album.id}
               onClick={() => setActiveAlbum(album)}

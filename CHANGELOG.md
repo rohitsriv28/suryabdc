@@ -4,6 +4,17 @@ All notable changes to the **Surya Business Development Center (SBDC) Web Portal
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-10
+
+### 🌟 Added & Updated
+
+- **Birgunj SYOB/GED Orientation Programme (`lib/data.ts`, `public/images/activities/`)**:
+  - Added 6 curated, descriptively named photographs from the **Orientation Programme on Business Development Services (SYOB/GED)** held on 4 December 2026 at Hardik Hotel, Birgunj (in collaboration with Helvetas Nepal).
+  - Added `album-birgunj-syobged` to `GALLERY_ALBUMS` and `act-birgunj-syobged` to `ACTIVITIES` in `lib/data.ts`.
+  - Updated `components/home/GalleryPreviewSection.tsx` to display `GALLERY_ALBUMS.slice(0, 4)` so the 4-column Homepage preview remains symmetrical while `/gallery` displays all 5 event albums.
+
+---
+
 ## [1.3.0] - 2026-11-30
 
 ### 🌟 Added & Updated

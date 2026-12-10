@@ -778,6 +778,60 @@ export const PROGRAM_TYPES = [
 
 export const GALLERY_ALBUMS: GalleryAlbum[] = [
   {
+    id: "album-birgunj-syobged",
+    title: "Orientation Programme on Business Development Services (SYOB/GED)",
+    category: "Events",
+    date: "4 December 2026",
+    location: "Hardik Hotel, Birgunj",
+    coverImage:
+      "/images/activities/2026-12_birgunj-syobged_participants-group-photo.jpg",
+    caption:
+      "SBDC, in collaboration with Helvetas Nepal, organised an orientation programme on entrepreneurship promotion and business development in Birgunj.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-syobged_participants-group-photo.jpg",
+        title: "Orientation Programme Group Portrait — Hardik Hotel",
+        description:
+          "Participants, women entrepreneurs, and facilitators gathered at Hardik Hotel, Birgunj for the SYOB/GED Business Development Services orientation.",
+      },
+      {
+        imageUrl: "/images/activities/2026-12_birgunj-syobged_event-banner.jpg",
+        title: "Official Event Banner — SYOB/GED Birgunj",
+        description:
+          "Orientation Programme on Business Development Services (SYOB/GED) for Entrepreneurship Promotion in Birgunj, in partnership with Helvetas Nepal.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-syobged_speaker-inelam-presentation.jpg",
+        title: "InElam Project Orientation Presentation",
+        description:
+          "Facilitator presenting entrepreneurship concepts, business planning, and market analysis beside the Helvetas Nepal InElam standee.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-syobged_facilitators-session-overview.jpg",
+        title: "Programme Facilitation Team in Session",
+        description:
+          "SBDC Founder Atul Kumar and programme facilitators guiding participants through structured enterprise development modules.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-syobged_women-entrepreneurs-group.jpg",
+        title: "Women Entrepreneurs & Participants Cohort",
+        description:
+          "Women entrepreneurs and founders alongside SBDC Founder Atul Kumar during the Birgunj orientation programme.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-syobged_group-activity-discussion-1.jpg",
+        title: "Interactive Roundtable Market Exercise",
+        description:
+          "Participants collaborating in an interactive group activity to explore local market opportunities and share business ideas.",
+      },
+    ],
+  },
+  {
     id: "album-chitwan-tot",
     title: "Investment Readiness Training of Trainers (ToT)",
     category: "Training",
@@ -958,6 +1012,23 @@ export const GALLERY_ALBUMS: GalleryAlbum[] = [
 ];
 
 export const ACTIVITIES: ActivityItem[] = [
+  {
+    id: "act-birgunj-syobged",
+    title: "Orientation Programme on Business Development Services (SYOB/GED)",
+    date: "4 December 2026",
+    location: "Hardik Hotel, Birgunj",
+    type: "Workshop",
+    participants: 25,
+    description:
+      "Organised by Surya Business Development Center (SBDC) in collaboration with Helvetas Nepal to promote entrepreneurship and business development in Birgunj, covering business concepts, planning, market analysis, and interactive group activities.",
+    image:
+      "/images/activities/2026-12_birgunj-syobged_participants-group-photo.jpg",
+    keyOutcomes: [
+      "Covered core business concepts, planning, and market analysis",
+      "Engaged participants in interactive market-opportunity exercises",
+      "Provided a networking platform for sharing local business ideas",
+    ],
+  },
   {
     id: "act-chitwan-tot",
     title: "Investment Readiness Training of Trainers (ToT)",
