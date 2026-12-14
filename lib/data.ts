@@ -806,7 +806,7 @@ export const GALLERY_ALBUMS: GalleryAlbum[] = [
           "/images/activities/2026-12_birgunj-syobged_speaker-inelam-presentation.jpg",
         title: "InElam Project Orientation Presentation",
         description:
-          "Facilitator presenting entrepreneurship concepts, business planning, and market analysis beside the Helvetas Nepal InElam standee.",
+          "Facilitator presenting entrepreneurship concepts, business planning, and market analysis.",
       },
       {
         imageUrl:
