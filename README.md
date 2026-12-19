@@ -104,7 +104,7 @@ SBDC utilizes a structured, audit-ready 6-stage lifecycle to deliver consistent 
 | **`/projects`**           | Case studies & initiatives          | Filterable portfolio of community, enterprise, and institutional engagements.                                                                                                  |
 | **`/activities`**         | Events & workshops calendar         | Timeline of conducted and upcoming capacity-building programs, conferences, and stakeholder forums.                                                                            |
 | **`/impact`**             | Evidence-based outcomes             | Impact statistics, regional enterprise reach, and verified success stories.                                                                                                    |
-| **`/gallery`**            | Visual archive                      | 5 curated 2026 event albums with interactive photo carousel modal, image titles, and descriptions.                                                                             |
+| **`/gallery`**            | Visual archive                      | 7 curated 2026 event albums with interactive photo carousel modal, image titles, and descriptions.                                                                             |
 | **`/contact`**            | Official inquiry portal             | Direct contact channels, Google Maps location, transactional Resend email dispatch (with anti-bot honeypot & sliding-window rate limiting), and official WhatsApp integration. |
 | **Legal Pages**           | Regulatory transparency             | Dedicated pages for [Disclaimer](/disclaimer), [Privacy Policy](/privacy-policy), and [Terms of Service](/terms-of-service).                                                   |
 
@@ -274,7 +274,7 @@ suryabdc-portal/
 │   ├── projects/               # Filterable projects, case studies & layout
 │   ├── activities/page.tsx     # Activity calendar & workshop records
 │   ├── impact/page.tsx         # Verified impact metrics & outcomes
-│   ├── gallery/                # 5-event photo gallery with interactive carousel modal & layout
+│   ├── gallery/                # 7-event photo gallery with interactive carousel modal & layout
 │   ├── contact/                # Contact details, inquiry form, WhatsApp link & layout
 │   ├── not-found.tsx           # Custom branded 404 page
 │   ├── disclaimer/page.tsx     # Facilitation & regulatory disclaimer

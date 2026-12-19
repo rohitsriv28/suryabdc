@@ -4,6 +4,20 @@ All notable changes to the **Surya Business Development Center (SBDC) Web Portal
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.2] - 2026-12-19
+
+### 🌟 Added & Updated
+
+- **Financial Literacy & Banking Awareness Session (`lib/data.ts`, `public/images/activities/`)**:
+  - Added 9 curated, descriptively named photographs from the **Financial Literacy & Banking Awareness Session** held on 13 December 2026 at Hardik Hotel, Birgunj, Parsa (in collaboration with Helvetas Nepal), featuring bank representatives Bicky Kuwar, Rohit Karna, and Aakriti Patel.
+  - Added `album-birgunj-financial-literacy` to `GALLERY_ALBUMS` (ordered sequentially from group portrait through session slides to interactive Q&A) and `act-birgunj-financial-literacy` to `ACTIVITIES`.
+- **Business Registration & Legal Awareness Session (`lib/data.ts`, `public/images/activities/`)**:
+  - Added 6 curated, descriptively named photographs from the **Business Registration & Legal Awareness Session** held on 13 December 2026 at Hardik Hotel, Birgunj, Parsa (in collaboration with Helvetas Nepal), guided by Suraj Sir from Gharelu Tatha Sana Udyog Karyalaya, Parsa.
+  - Added `album-birgunj-business-registration` to `GALLERY_ALBUMS` and `act-birgunj-business-registration` to `ACTIVITIES`.
+- Total curated 2026 event albums in `/gallery` increased from 5 to **7** (the Homepage preview continues to display the 4 most recent albums).
+
+---
+
 ## [1.3.1] - 2026-12-10
 
 ### 🌟 Added & Updated

@@ -3,13 +3,13 @@ export interface PageMetadataConfig {
   description: string;
   canonical: string;
   changeFrequency?:
-    | "always"
-    | "hourly"
-    | "daily"
-    | "weekly"
-    | "monthly"
-    | "yearly"
-    | "never";
+  | "always"
+  | "hourly"
+  | "daily"
+  | "weekly"
+  | "monthly"
+  | "yearly"
+  | "never";
   priority?: number;
 }
 
@@ -778,6 +778,137 @@ export const PROGRAM_TYPES = [
 
 export const GALLERY_ALBUMS: GalleryAlbum[] = [
   {
+    id: "album-birgunj-financial-literacy",
+    title: "Financial Literacy & Banking Awareness Session",
+    category: "Events",
+    date: "13 December 2026",
+    location: "Hardik Hotel, Birgunj, Parsa",
+    coverImage:
+      "/images/activities/2026-12_birgunj-financial-literacy_participants-resource-persons-group.jpg",
+    caption:
+      "SBDC, in collaboration with Helvetas Nepal, organised an informative session with bank representatives on MSME loans, women-entrepreneur schemes, business financing, and everyday banking services.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_participants-resource-persons-group.jpg",
+        title: "Participants & Bank Resource Persons — Group Portrait",
+        description:
+          "Entrepreneurs gathered with bank representatives Bicky Kuwar, Rohit Karna, and Aakriti Patel at Hardik Hotel, Birgunj following the Financial Literacy & Banking Awareness Session.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_aakriti-patel-opening-presentation.jpg",
+        title: "Opening Session — Building Your Financial Future",
+        description:
+          "Bank representative Aakriti Patel introducing business banking fundamentals, opening and using business bank accounts.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_aakriti-patel-company-documents-slide.jpg",
+        title: "Required Documents for Company Accounts",
+        description:
+          "Aakriti Patel detailing essential paperwork for private and public limited companies, including registration certificates, MOA/AOA, PAN/VAT, board resolutions, and KYC.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_aakriti-patel-banking-tools-slide.jpg",
+        title: "Everyday Digital & Business Banking Tools",
+        description:
+          "Practical walkthrough of cheque books, mobile and internet banking, debit cards, and QR/digital payment tools for day-to-day enterprise operations.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_msme-loans-title-slide.jpg",
+        title: "Loans for MSMEs — Cottage & Small-Scale Industries",
+        description:
+          "Session slide introducing practical financing options, bank appraisal criteria, and enterprise readiness for Nepal's cottage and small-scale industries.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_banker-msme-loans-introduction.jpg",
+        title: "Loans for MSMEs & Cottage Industries",
+        description:
+          "Resource person walking participants through financing options, bank appraisal criteria, and enterprise readiness for cottage and small-scale industries in Nepal.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_banker-msme-women-schemes-slide.jpg",
+        title: "Overview of Women Entrepreneur & MSME Loan Schemes",
+        description:
+          "Clear presentation of dedicated women-entrepreneur products, micro and small enterprise loans, and subsidized priority banking programmes in Nepal.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_banker-msme-schemes-panel-view.jpg",
+        title: "MSME & Women Entrepreneur Banking Schemes",
+        description:
+          "Bank representative sharing practical insights on MSME loan products, subsidized priority programmes, and dedicated schemes for women-led businesses.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-financial-literacy_participants-interactive-discussion.jpg",
+        title: "Interactive Participant Discussion & Q&A",
+        description:
+          "Entrepreneurs actively sharing questions and discussing real financing needs during an engaging roundtable session.",
+      },
+    ],
+  },
+  {
+    id: "album-birgunj-business-registration",
+    title: "Business Registration & Legal Awareness Session",
+    category: "Events",
+    date: "13 December 2026",
+    location: "Hardik Hotel, Birgunj, Parsa",
+    coverImage:
+      "/images/activities/2026-12_birgunj-business-registration_speaker-presentation-slide.jpg",
+    caption:
+      "SBDC, in collaboration with Helvetas Nepal, organised an informative session on business registration procedures, government facilities, legal requirements, and documentation.",
+    photos: [
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-business-registration_speaker-presentation-slide.jpg",
+        title: "Session Presentation — Business Registration & Banking",
+        description:
+          "Suraj Sir from Gharelu Tatha Sana Udyog Karyalaya, Parsa presenting.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-business-registration_participants-session-overview.jpg",
+        title: "Participants Attending the Awareness Session",
+        description:
+          "Aspiring and existing entrepreneurs gathered at Hardik Hotel, Birgunj for practical guidance on starting and legally operating a business.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-business-registration_speaker-addressing-participants.jpg",
+        title: "Guidance on Registration & Government Facilities",
+        description:
+          "Suraj Sir walking participants through business registration steps, available government incentives, and required documentation.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-business-registration_participant-qa-discussion.jpg",
+        title: "Interactive Q&A & Doubt Clarification",
+        description:
+          "An interactive discussion between Suraj Sir and SBDC's CEO Atul Raut.",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-business-registration_document-guidance-query.jpg",
+        title: "Hands-On Document Guidance & Review",
+        description:
+          "",
+      },
+      {
+        imageUrl:
+          "/images/activities/2026-12_birgunj-business-registration_speaker-inelam-banner.jpg",
+        title: "Key Takeaways — Helvetas Nepal InElam Partnership",
+        description:
+          "Suraj Sir sharing concluding guidance.",
+      },
+    ],
+  },
+  {
     id: "album-birgunj-syobged",
     title: "Orientation Programme on Business Development Services (SYOB/GED)",
     category: "Events",
@@ -1012,6 +1143,40 @@ export const GALLERY_ALBUMS: GalleryAlbum[] = [
 ];
 
 export const ACTIVITIES: ActivityItem[] = [
+  {
+    id: "act-birgunj-financial-literacy",
+    title: "Financial Literacy & Banking Awareness Session",
+    date: "13 December 2026",
+    location: "Hardik Hotel, Birgunj, Parsa",
+    type: "Workshop",
+    participants: 15,
+    description:
+      "Organised by Surya Business Development Center (SBDC) in collaboration with Helvetas Nepal, featuring bank representatives Bicky Kuwar, Rohit Karna, and Aakriti Patel sharing practical insights on MSME loan facilities, banking schemes for entrepreneurs and women-led businesses, business financing options, and everyday banking services.",
+    image:
+      "/images/activities/2026-12_birgunj-financial-literacy_participants-resource-persons-group.jpg",
+    keyOutcomes: [
+      "Explained MSME loan facilities and dedicated schemes for women-led businesses",
+      "Guided entrepreneurs on business bank accounts, documentation, and digital banking tools",
+      "Addressed participant questions on accessing financing to start and grow enterprises",
+    ],
+  },
+  {
+    id: "act-birgunj-business-registration",
+    title: "Business Registration & Legal Awareness Session",
+    date: "13 December 2026",
+    location: "Hardik Hotel, Birgunj, Parsa",
+    type: "Workshop",
+    participants: 15,
+    description:
+      "Organised by Surya Business Development Center (SBDC) in collaboration with Helvetas Nepal, featuring Suraj Sir from Gharelu Tatha Sana Udyog Karyalaya, Parsa, guiding participants on business registration procedures, government facilities, legal requirements, and necessary documentation.",
+    image:
+      "/images/activities/2026-12_birgunj-business-registration_speaker-presentation-slide.jpg",
+    keyOutcomes: [
+      "Guided participants on business registration procedures and legal requirements",
+      "Explained available government facilities and required documentation",
+      "Addressed participant queries on starting and legally operating a business",
+    ],
+  },
   {
     id: "act-birgunj-syobged",
     title: "Orientation Programme on Business Development Services (SYOB/GED)",
