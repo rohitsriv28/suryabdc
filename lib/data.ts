@@ -84,11 +84,6 @@ export const SCHEMA_ORGANIZATION = {
           name: "Minakshi Nanda",
           jobTitle: "Head of Operations & Business Development",
         },
-        {
-          "@type": "Person",
-          name: "Rohit Srivastava",
-          jobTitle: "CTO – Head of Technology and Digital Operations",
-        },
       ],
       knowsAbout: [
         "Business Development & Advisory",
@@ -682,19 +677,6 @@ export const TEAM_MEMBERS: TeamMemberItem[] = [
       "Business Development",
       "Program Execution",
       "Institutional Relations",
-    ],
-  },
-  {
-    id: "rohit-srivastava",
-    name: "Rohit Srivastava",
-    role: "CTO – Head of Technology and Digital Operations",
-    bio: "Architecting digital infrastructure, technology strategy, system design, and scalable workflow automation to drive seamless business and client operations.",
-    image: "/images/rohit-srivastava.png",
-    expertise: [
-      "Technology Strategy",
-      "Systems Architecture",
-      "Digital Transformation",
-      "Workflow Automation",
     ],
   },
 ];
